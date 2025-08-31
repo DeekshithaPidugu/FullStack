@@ -1,0 +1,75 @@
+/* Apply font and background */
+body {
+  font-family: Arial, sans-serif;
+  background: url(https://t3.ftcdn.net/jpg/02/50/85/86/360_F_250858668_6OWz3p3Hnv97xm40C0GBEATOM7FDp0Nm.jpg);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card-like container */
+form, .success-box {
+  background: rgba(255,255,255,0.1);
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  width: 350px;
+  text-align: center;
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 20px;
+  color: whitesmoke;
+}
+
+/* Input fields */
+input, textarea {
+  
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* Input focus */
+input:focus, textarea:focus {
+  border-color: #007BFF;
+  box-shadow: 0 0 4px rgba(0,123,255,0.4);
+}
+
+/* Radio buttons aligned */
+input[type="radio"] {
+  width: auto;
+  margin: 0 5px;
+}
+
+/* Submit button */
+input[type="submit"] {
+  background: #08d43f;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+  background: #0056b3;
+}
+
+/* Success message */
+.success-box {
+  width: 400px;
+}
+
+.success-box h2 {
+  color: green;
+}
